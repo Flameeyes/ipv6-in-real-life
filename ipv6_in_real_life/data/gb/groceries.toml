@@ -34,6 +34,9 @@ main_host = "www.lidl.co.uk"
 
 [[groceries]]
 main_host = "www.asda.com"
+additional_hosts = [
+  "login.asda.com",
+]
 
 [[groceries]]
 main_host = "www.aldi.co.uk"
