@@ -86,12 +86,6 @@ main_host = "fastnet.co.uk"
 main_host = "fibre.net"
 
 [[telco]]
-main_host = "www.giganet.uk"
-additional_hosts = [
-  "order.giganet.uk",
-]
-
-[[telco]]
 main_host = "www.idnet.com"
 additional_hosts = [
   "portal.idnet.com",
@@ -116,7 +110,7 @@ main_host = "ogi.wales"
 [[telco]]
 main_host = "pinemedia.net"
 additional_hosts = [
-  "help.pinemedia.net",
+  "my.pinemedia.net",
 ]
 
 [[telco]]
@@ -170,6 +164,9 @@ additional_hosts = [
 
 [[telco]]
 main_host = "www.cuckoo.co"
+additional_hosts = [
+  "my.cuckoo.co",
+]
 
 [[telco]]
 main_host = "brdy.com"
