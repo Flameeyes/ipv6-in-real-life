@@ -14,7 +14,6 @@ additional_hosts = [
   "my.dpd.co.uk",
   "send.dpd.co.uk",
   "login.dpd.co.uk",
-  "dpdlocal-online.co.uk",
 ]
 
 [[logistics]]

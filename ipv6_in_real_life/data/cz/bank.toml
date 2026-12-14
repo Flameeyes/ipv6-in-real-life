@@ -5,7 +5,6 @@
 [[bank]]
 main_host = "www.csob.cz"
 additional_hosts = [
-  "online.csob.cz",
   "identita.csob.cz",
 ]
 

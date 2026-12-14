@@ -15,9 +15,9 @@ additional_hosts = [
 ]
 
 [[bank]]
-main_host = "www.medbank.lt"
+main_host = "www.urbo.lt"
 additional_hosts = [
-  "ibs.medbank.lt",
+  "ibs.urbo.lt",
 ]
 
 [[bank]]
