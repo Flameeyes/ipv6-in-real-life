@@ -22,3 +22,15 @@ main_host = "www.costco.com"
 additional_hosts = [
   "signin.costco.com",
 ]
+
+[[groceries]]
+main_host = "target.com"
+
+[[groceries]]
+main_host = "walmart.com"
+
+[[groceries]]
+main_host = "wholefoodsmarket.com"
+additional_hosts = [
+  "www.amazon.com",
+]

@@ -13,3 +13,15 @@ main_host = "www.airbank.cz"
 additional_hosts = [
   "ib.airbank.cz",
 ]
+
+[[bank]]
+main_host = "www.csas.cz"
+
+[[bank]]
+main_host = "www.fio.cz"
+additional_hosts = [
+  "ebroker.fio.cz",
+]
+
+[[bank]]
+main_host = "www.kb.cz"

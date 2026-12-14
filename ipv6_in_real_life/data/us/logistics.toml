@@ -1,0 +1,9 @@
+# SPDX-FileCopyrightText: 2026 Bob the Skull
+#
+# SPDX-License-Identifier: 0BSD
+
+[[logistics]]
+main_host = "usps.com"
+additional_hosts = [
+  "verified.usps.com",
+]

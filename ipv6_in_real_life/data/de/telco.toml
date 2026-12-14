@@ -1,0 +1,9 @@
+# SPDX-FileCopyrightText: 2026 Bob the Skull
+#
+# SPDX-License-Identifier: 0BSD
+
+[[telco]]
+main_host = "telekom.de"
+
+[[telco]]
+main_host = "vodafone.de"

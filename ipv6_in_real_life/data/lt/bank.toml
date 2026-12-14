@@ -37,3 +37,6 @@ additional_hosts = [
 
 [[bank]]
 main_host = "www.bigbank.lt"
+
+[[bank]]
+main_host = "swedbank.lt"

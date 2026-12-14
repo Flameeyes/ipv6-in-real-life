@@ -31,3 +31,6 @@ additional_hosts = [
 
 [[transport]]
 main_host = "www.idos.cz"
+
+[[transport]]
+main_host = "www.leoexpress.com"

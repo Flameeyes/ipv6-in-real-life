@@ -1,0 +1,9 @@
+# SPDX-FileCopyrightText: 2026 Bob the Skull
+#
+# SPDX-License-Identifier: 0BSD
+
+[[transport]]
+main_host = "ratp.fr"
+
+[[transport]]
+main_host = "sncf-connect.com"

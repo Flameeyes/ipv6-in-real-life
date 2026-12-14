@@ -16,3 +16,9 @@ main_host = "www.walgreens.com"
 
 [[medical]]
 main_host = "www.riteaid.com"
+
+[[medical]]
+main_host = "kaiserpermanente.org"
+additional_hosts = [
+  "identityauth.kaiserpermanente.org",
+]

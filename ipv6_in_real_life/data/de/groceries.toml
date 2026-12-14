@@ -1,0 +1,9 @@
+# SPDX-FileCopyrightText: 2026 Bob the Skull
+#
+# SPDX-License-Identifier: 0BSD
+
+[[groceries]]
+main_host = "edeka.de"
+
+[[groceries]]
+main_host = "lidl.de"

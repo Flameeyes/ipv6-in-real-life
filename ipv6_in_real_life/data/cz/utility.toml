@@ -19,3 +19,6 @@ main_host = "www.pvk.cz"
 additional_hosts = [
   "portal.pvk.cz",
 ]
+
+[[utility]]
+main_host = "www.eon.cz"

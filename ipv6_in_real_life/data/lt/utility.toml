@@ -16,3 +16,6 @@ additional_hosts = [
 
 [[utility]]
 main_host = "www.enefit.lt"
+
+[[utility]]
+main_host = "www.eso.lt"
