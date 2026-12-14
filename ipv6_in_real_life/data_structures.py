@@ -6,6 +6,7 @@ import asyncio
 import dataclasses
 import datetime
 import logging
+import random
 from collections.abc import Iterable, Sequence
 from typing import Any
 
@@ -16,6 +17,55 @@ import pycountry
 from . import observability
 
 _LOGGER = logging.getLogger(__name__)
+
+# Number of attempts for a single DNS query, including the first one.
+# Only timeouts are retried: any other error (NXDOMAIN, a missing record, ...)
+# is definitive and fails straight away.
+_MAX_QUERY_ATTEMPTS = 3
+
+# Base and cap for the splayed retry delay, in seconds. Each retry waits a
+# random time up to base * 2**attempt (capped), so hosts that time out
+# together — for instance when a whole zone's nameservers stall — do not all
+# retry in lockstep and hammer the resolver again at the same instant.
+_RETRY_BASE_DELAY = 1.0
+_RETRY_MAX_DELAY = 8.0
+
+
+async def _query_with_retries(
+    resolver: aiodns.DNSResolver, hostname: str, record_type: str
+) -> list[aiodns.QueryResult]:
+    """Resolve one record, retrying timeouts with a splayed backoff.
+
+    Recursive resolvers occasionally take longer than c-ares' own timeout
+    to answer — e.g. when an authoritative server stalls on a cold
+    delegation walk — even though the record exists. Retrying a couple of
+    times a little later usually succeeds, and the randomised delay keeps
+    simultaneous retries from bunching up again.
+    """
+    last_error: aiodns.error.DNSError | None = None
+    for attempt in range(_MAX_QUERY_ATTEMPTS):
+        try:
+            return await resolver.query(hostname, record_type)
+        except aiodns.error.DNSError as e:
+            code, *_ = e.args
+            if pycares.errno.errorcode[code] != "ARES_ETIMEOUT":
+                raise
+            last_error = e
+            if attempt + 1 < _MAX_QUERY_ATTEMPTS:
+                delay = random.uniform(
+                    0, min(_RETRY_MAX_DELAY, _RETRY_BASE_DELAY * 2**attempt)
+                )
+                _LOGGER.debug(
+                    "%s %s query timed out (attempt %d/%d), retrying in %.2fs",
+                    hostname,
+                    record_type,
+                    attempt + 1,
+                    _MAX_QUERY_ATTEMPTS,
+                    delay,
+                )
+                await asyncio.sleep(delay)
+    assert last_error is not None
+    raise last_error
 
 
 @dataclasses.dataclass
@@ -36,7 +86,7 @@ class Host:
 
     async def resolve(self, resolver: aiodns.DNSResolver) -> None:
         try:
-            await resolver.query(self.name, "A")
+            await _query_with_retries(resolver, self.name, "A")
             self.has_ipv4_address = True
         except aiodns.error.DNSError as e:
             _LOGGER.warning(
@@ -52,7 +102,7 @@ class Host:
             observability.Metrics.get().count_ipv4_resolution_success()
 
         try:
-            all_results = await resolver.query(self.name, "AAAA")
+            all_results = await _query_with_retries(resolver, self.name, "AAAA")
             _LOGGER.debug(f"{self.name} resolved to {all_results!r}")
         except aiodns.error.DNSError as e:
             self.has_ipv6_address = False
