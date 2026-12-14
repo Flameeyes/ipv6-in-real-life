@@ -44,3 +44,17 @@ additional_hosts = [
   "promo.bankofamerica.com",
   "secure.bankofamerica.com",
 ]
+[[bank]]
+main_host = "capitalone.com"
+additional_hosts = [
+  "verified.capitalone.com",
+]
+
+[[bank]]
+main_host = "citi.com"
+
+[[bank]]
+main_host = "usbank.com"
+additional_hosts = [
+  "onlinebanking.usbank.com",
+]

@@ -19,3 +19,9 @@ main_host = "www.eurospar.ie"
 additional_hosts = [
   "www.offtheshelf.ie",
 ]
+
+[[groceries]]
+main_host = "supervalu.ie"
+
+[[groceries]]
+main_host = "www.aldi.ie"

@@ -16,3 +16,9 @@ main_host = "www.conad.it"
 additional_hosts = [
   "my.conad.it",
 ]
+
+[[groceries]]
+main_host = "www.coop.it"
+
+[[groceries]]
+main_host = "www.esselunga.it"

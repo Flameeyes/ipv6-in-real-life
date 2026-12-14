@@ -13,3 +13,6 @@ main_host = "www.autobusubilietai.lt"
 
 [[transport]]
 main_host = "autobusustotis.lt"
+
+[[transport]]
+main_host = "www.airbaltic.com"

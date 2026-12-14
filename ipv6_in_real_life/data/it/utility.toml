@@ -17,3 +17,6 @@ additional_hosts = [
 
 [[utility]]
 main_host = "octopusenergy.it"
+
+[[utility]]
+main_host = "www.a2a.it"

@@ -1,0 +1,9 @@
+# SPDX-FileCopyrightText: 2026 Bob the Skull
+#
+# SPDX-License-Identifier: 0BSD
+
+[[groceries]]
+main_host = "auchan.fr"
+
+[[groceries]]
+main_host = "carrefour.fr"

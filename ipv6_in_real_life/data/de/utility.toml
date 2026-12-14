@@ -1,0 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Bob the Skull
+#
+# SPDX-License-Identifier: 0BSD
+
+[[utility]]
+main_host = "eon.de"

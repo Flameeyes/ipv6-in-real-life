@@ -16,3 +16,9 @@ additional_hosts = [
 
 [[transport]]
 main_host = "www.dublinbikes.ie"
+
+[[transport]]
+main_host = "www.aerlingus.com"
+
+[[transport]]
+main_host = "www.ryanair.com"

@@ -23,3 +23,21 @@ main_host = "www.myorca.com"
 additional_hosts = [
   "info.myorca.com",
 ]
+
+[[transport]]
+main_host = "southwest.com"
+additional_hosts = [
+  "www.southwest.com",
+]
+
+[[transport]]
+main_host = "uber.com"
+additional_hosts = [
+  "auth.uber.com",
+]
+
+[[transport]]
+main_host = "united.com"
+additional_hosts = [
+  "www.united.com",
+]

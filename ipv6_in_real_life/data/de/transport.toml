@@ -1,0 +1,12 @@
+# SPDX-FileCopyrightText: 2026 Bob the Skull
+#
+# SPDX-License-Identifier: 0BSD
+
+[[transport]]
+main_host = "bahn.de"
+
+[[transport]]
+main_host = "flixbus.de"
+additional_hosts = [
+  "shop.flixbus.co.uk",
+]

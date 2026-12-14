@@ -32,3 +32,9 @@ main_host = "mobilitadimarca.it"
 
 [[transport]]
 main_host = "www.autobus.it"
+
+[[transport]]
+main_host = "www.ita-airways.com"
+
+[[transport]]
+main_host = "www.trenord.it"
