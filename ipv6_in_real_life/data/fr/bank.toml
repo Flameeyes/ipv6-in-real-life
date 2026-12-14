@@ -63,6 +63,9 @@ main_host = "www.monabanq.com"
 
 [[bank]]
 main_host = "www.bforbank.com"
+additional_hosts = [
+  "customers.bforbank.com",
+]
 
 [[bank]]
 main_host = "qonto.com"

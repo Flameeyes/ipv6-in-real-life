@@ -13,6 +13,9 @@ main_host = "www.wealthfront.com"
 
 [[bank]]
 main_host = "www.acorns.com"
+additional_hosts = [
+  "oak.acorns.com",
+]
 
 [[bank]]
 main_host = "www.chase.com"

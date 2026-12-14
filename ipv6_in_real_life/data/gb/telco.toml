@@ -82,6 +82,9 @@ main_host = "broadband.yourcoop.coop"
 
 [[telco]]
 main_host = "www.cuckoo.co"
+additional_hosts = [
+  "my.cuckoo.co",
+]
 
 [[telco]]
 main_host = "fastnet.co.uk"
@@ -110,6 +113,9 @@ additional_hosts = [
 
 [[telco]]
 main_host = "ogi.wales"
+additional_hosts = [
+  "my.ogi.wales",
+]
 
 [[telco]]
 main_host = "pinemedia.net"
