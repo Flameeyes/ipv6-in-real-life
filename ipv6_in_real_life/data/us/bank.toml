@@ -44,10 +44,3 @@ additional_hosts = [
   "promo.bankofamerica.com",
   "secure.bankofamerica.com",
 ]
-
-[[bank]]
-name = "Comerica Bank"
-main_host = "www.comerica.com"
-additional_hosts = [
-  "webbanking.comerica.com",
-]

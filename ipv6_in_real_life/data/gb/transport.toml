@@ -128,7 +128,7 @@ additional_hosts = [
 [[transport]]
 main_host = "www.tpexpress.co.uk"
 additional_hosts = [
-  "myaccount.tpexpress.co.uk",
+  "ticket.tpexpress.co.uk",
 ]
 
 [[transport]]

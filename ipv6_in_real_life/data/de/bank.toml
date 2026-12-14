@@ -10,9 +10,6 @@ additional_hosts = [
 
 [[bank]]
 main_host = "www.ing.de"
-additional_hosts = [
-  "access.ing.de",
-]
 
 [[bank]]
 main_host = "www.comdirect.de"
@@ -22,9 +19,6 @@ additional_hosts = [
 
 [[bank]]
 main_host = "www.commerzbank.de"
-additional_hosts = [
-  "kunden.commerzbank.de",
-]
 
 [[bank]]
 main_host = "www.deutsche-bank.de"
@@ -56,7 +50,7 @@ additional_hosts = [
 ]
 
 [[bank]]
-main_host = "www.lbb.de"
+main_host = "www.berliner-sparkasse.de"
 additional_hosts = [
   "stbsk.eu.auth0.com",
 ]
@@ -85,16 +79,16 @@ additional_hosts = [
   "www.raiba-muc-sued.de",
   "www.muenchner-bank.de",
   "www.rb-nr.de",
-  "www.bankhaus-rsa.de",
+  "www.vb-rb.de",
   "www.vrbankeg.de",
-  "www.voba-mg.de",
+  "www.voba-rhld.de",
   "www.genobroker.de",
 ]
 
 [[bank]]
 main_host = "www.solarisgroup.com"
 additional_hosts = [
-  "adac-banking.solarisgroup.com",
+  "banking.adac-kreditkarte.de",
 ]
 
 [[bank]]
@@ -108,9 +102,6 @@ main_host = "www.tomorrow.one"
 
 [[bank]]
 main_host = "www.gls.de"
-additional_hosts = [
-  "www.gls-online-filiale.de",
-]
 
 [[bank]]
 main_host = "www.apobank.de"
@@ -132,7 +123,6 @@ additional_hosts = [
 [[bank]]
 main_host = "www.ethikbank.de"
 additional_hosts = [
-  "www.ethikbank-onlinebanking.de",
   "ethikbank.service.meininvest.de",
   "www.genobroker.de",
 ]
@@ -147,13 +137,10 @@ additional_hosts = [
 main_host = "www.kd-bank.de"
 
 [[bank]]
-main_host = "www.pax-bank.de"
+main_host = "www.pax-bkc.de"
 
 [[bank]]
 main_host = "www.sparda-west.de"
-additional_hosts = [
-  "banking.sparda-west.de",
-]
 
 [[bank]]
 main_host = "www.sparda-hessen.de"

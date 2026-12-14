@@ -21,10 +21,7 @@ additional_hosts = [
 ]
 
 [[bank]]
-main_host = "www.nutmeg.com"
-additional_hosts = [
-  "login.nutmeg.com",
-]
+main_host = "www.personalinvesting.jpmorgan.com"
 
 [[bank]]
 main_host = "www.metrobankonline.co.uk"

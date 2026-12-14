@@ -130,12 +130,9 @@ additional_hosts = [
 ]
 
 [[telco]]
-main_host = "www.ghostbroadband.co.uk"
-
-[[telco]]
 main_host = "www.syscomm.co.uk"
 additional_hosts = [
-  "portal.syscomm.org",
+  "servicedesk.syscomm.co.uk",
 ]
 
 [[telco]]
