@@ -10,6 +10,9 @@ additional_hosts = [
 
 [[utility]]
 main_host = "www.britishgas.co.uk"
+additional_hosts = [
+  "identity.auth.britishgas.co.uk",
+]
 
 [[utility]]
 main_host = "www.ovoenergy.com"
@@ -20,6 +23,9 @@ additional_hosts = [
 
 [[utility]]
 main_host = "octopus.energy"
+additional_hosts = [
+  "auth.octopus.energy",
+]
 
 [[utility]]
 main_host = "uk.shellenergy.com"
