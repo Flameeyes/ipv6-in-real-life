@@ -10,6 +10,10 @@ additional_hosts = [
 
 [[telco]]
 main_host = "www.vodafone.co.uk"
+additional_hosts = [
+  "login.vodafone.co.uk",
+  "myaccount.vodafone.co.uk",
+]
 
 [[telco]]
 main_host = "ee.co.uk"
@@ -115,6 +119,9 @@ additional_hosts = [
 
 [[telco]]
 main_host = "www.sky.com"
+additional_hosts = [
+  "id.sky.com",
+]
 
 [[telco]]
 main_host = "www.ghostbroadband.co.uk"
