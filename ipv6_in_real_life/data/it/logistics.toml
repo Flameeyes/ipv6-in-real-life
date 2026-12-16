@@ -4,3 +4,12 @@
 
 [[logistics]]
 main_host = "www.poste.it"
+
+[[logistics]]
+main_host = "www.brt.it"
+
+[[logistics]]
+main_host = "gls-group.com"
+additional_hosts = [
+  "www.gls-italy.com",
+]

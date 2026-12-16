@@ -22,3 +22,24 @@ main_host = "www.coop.it"
 
 [[groceries]]
 main_host = "www.esselunga.it"
+
+[[groceries]]
+main_host = "www.pam.it"
+
+[[groceries]]
+main_host = "www.tigros.it"
+
+[[groceries]]
+main_host = "www.eurospin.it"
+
+[[groceries]]
+main_host = "www.mdspa.it"
+
+[[groceries]]
+main_host = "www.penny.it"
+
+[[groceries]]
+main_host = "crai.it"
+
+[[groceries]]
+main_host = "www.bennet.com"

@@ -43,3 +43,6 @@ main_host = "www.vynoteka.lt"
 
 [[groceries]]
 main_host = "barbora.lt"
+
+[[groceries]]
+main_host = "www.lastmile.lt"

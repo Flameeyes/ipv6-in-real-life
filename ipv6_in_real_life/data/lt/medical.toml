@@ -7,3 +7,9 @@ main_host = "camelia.lt"
 
 [[medical]]
 main_host = "www.eurovaistine.lt"
+
+[[medical]]
+main_host = "www.gintarine.lt"
+
+[[medical]]
+main_host = "www.benu.lt"

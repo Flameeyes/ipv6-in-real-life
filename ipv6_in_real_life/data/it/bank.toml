@@ -64,3 +64,24 @@ main_host = "www.bancaetica.it"
 additional_hosts = [
   "banking.bancaetica.it",
 ]
+
+[[bank]]
+main_host = "www.bper.it"
+
+[[bank]]
+main_host = "www.mps.it"
+
+[[bank]]
+main_host = "www.finecobank.com"
+
+[[bank]]
+main_host = "www.credem.it"
+additional_hosts = [
+  "accesso-privati.credem.it",
+]
+
+[[bank]]
+main_host = "www.hellobank.it"
+additional_hosts = [
+  "banking.hellobank.it",
+]
