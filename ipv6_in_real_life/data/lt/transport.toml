@@ -16,3 +16,12 @@ main_host = "autobusustotis.lt"
 
 [[transport]]
 main_host = "www.airbaltic.com"
+
+[[transport]]
+main_host = "www.judu.lt"
+
+[[transport]]
+main_host = "www.ltou.lt"
+
+[[transport]]
+main_host = "www.kvt.lt"

@@ -4,3 +4,9 @@
 
 [[medical]]
 main_host = "www.salute.gov.it"
+
+[[medical]]
+main_host = "www.doctolib.it"
+
+[[medical]]
+main_host = "www.miodottore.it"

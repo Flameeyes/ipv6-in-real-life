@@ -40,3 +40,6 @@ main_host = "www.bigbank.lt"
 
 [[bank]]
 main_host = "swedbank.lt"
+
+[[bank]]
+main_host = "www.paysera.lt"
