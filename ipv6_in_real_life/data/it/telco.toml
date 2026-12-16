@@ -28,3 +28,21 @@ main_host = "www.iliad.it"
 
 [[telco]]
 main_host = "www.fastweb.it"
+
+[[telco]]
+main_host = "www.ho-mobile.it"
+
+[[telco]]
+main_host = "www.kenamobile.it"
+
+[[telco]]
+main_host = "www.postemobile.it"
+
+[[telco]]
+main_host = "www.verymobile.it"
+
+[[telco]]
+main_host = "www.coopvoce.it"
+additional_hosts = [
+  "my.coopvoce.it",
+]

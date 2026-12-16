@@ -20,3 +20,30 @@ main_host = "octopusenergy.it"
 
 [[utility]]
 main_host = "www.a2a.it"
+
+[[utility]]
+main_host = "www.edison.it"
+
+[[utility]]
+main_host = "eniplenitude.com"
+
+[[utility]]
+main_host = "www.acea.it"
+
+[[utility]]
+main_host = "www.gruppohera.it"
+
+[[utility]]
+main_host = "www.sorgenia.it"
+additional_hosts = [
+  "areaclienti.sorgenia.it",
+]
+
+[[utility]]
+main_host = "www.gruppoiren.it"
+
+[[utility]]
+main_host = "www.engie.it"
+
+[[utility]]
+main_host = "www.eon-energia.com"

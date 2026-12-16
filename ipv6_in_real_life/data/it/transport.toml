@@ -38,3 +38,18 @@ main_host = "www.ita-airways.com"
 
 [[transport]]
 main_host = "www.trenord.it"
+
+[[transport]]
+main_host = "flixbus.it"
+additional_hosts = [
+  "shop.flixbus.co.uk",
+]
+
+[[transport]]
+main_host = "www.telepass.com"
+
+[[transport]]
+main_host = "www.volotea.com"
+
+[[transport]]
+main_host = "www.atac.roma.it"

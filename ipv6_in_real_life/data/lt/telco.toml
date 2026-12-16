@@ -29,3 +29,6 @@ main_host = "init.lt"
 
 [[telco]]
 main_host = "www.balticum.lt"
+
+[[telco]]
+main_host = "www.pildyk.lt"
